@@ -1,0 +1,56 @@
+{
+  "site": "oceanprana",
+  "originalUrl": "https://oceanprana.com/",
+  "originalDomain": "oceanprana.com",
+  "siteType": "single-page",
+  "industry": "freediving-retreat",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Poppins",
+    "allowed": ["Poppins"],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": ["#063B66", "#F6921E"],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 48,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "subtle",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#100 Coastal Minimalism",
+    "supporting": ["#60 Typography-First Design"],
+    "layout": ["#65 Immersive Full-Screen", "#63 Split-Screen Layout"],
+    "interaction": ["#72 Scroll-Triggered Animation Design", "#71 Micro-interaction-Driven UI"]
+  },
+  "notes": [
+    "Poppins is the original site's custom uploaded font and matches the rounded logo lettering.",
+    "Use zero inter-section gaps; compact intentional padding inside sections.",
+    "Only original Ocean Prana media, resized and converted to WebP locally.",
+    "No slideshow numbers, arrows, play or pause controls."
+  ]
+}

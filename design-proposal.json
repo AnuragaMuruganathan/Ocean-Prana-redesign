@@ -1,0 +1,18 @@
+{
+  "site": "oceanprana",
+  "industry": "freediving-retreat",
+  "style": {
+    "primary": "#100 Coastal Minimalism",
+    "supporting": ["#60 Typography-First Design"],
+    "layout": ["#65 Immersive Full-Screen", "#63 Split-Screen Layout"],
+    "interaction": ["#72 Scroll-Triggered Animation Design", "#71 Micro-interaction-Driven UI"]
+  },
+  "fonts": ["Poppins"],
+  "palette": ["#063B66", "#F6921E", "#F4F8F7"],
+  "hero": "full-bleed original Amed underwater photograph with a compact lower-left typographic panel and orange primary action",
+  "sections": ["cinematic underwater hero", "instructor story with paired dive images", "interactive AIDA course explorer", "yoga split with real class schedule", "poolside dining editorial split", "three-stay equal image gallery", "current offer pair", "contact and compact footer"],
+  "motifs": ["logo sun disc as the active course marker", "circular dive masks derived from the logo"],
+  "components": ["CourseExplorer", "HeroCrossfade", "FooterHeight", "Reveal"],
+  "header": "sticky solid deep ocean blue, original white logo left, concise navigation right",
+  "footer": "compact single-line ocean blue with contact and internal section links"
+}
